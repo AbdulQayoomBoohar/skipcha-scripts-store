@@ -1,0 +1,160 @@
+{
+  "store": "skipcha-scripts-store",
+  "count": 22,
+  "scripts": [
+    {
+      "name": "adcoins.php",
+      "file": "adcoins.php",
+      "site": "adcoins",
+      "language": "php",
+      "url": "https://raw.githubusercontent.com/AbdulQayoomBoohar/skipcha-scripts-store/main/adcoins.php"
+    },
+    {
+      "name": "adslab_recognition_example.php",
+      "file": "adslab_recognition_example.php",
+      "site": "adslab_recognition",
+      "language": "php",
+      "url": "https://raw.githubusercontent.com/AbdulQayoomBoohar/skipcha-scripts-store/main/adslab_recognition_example.php"
+    },
+    {
+      "name": "claimtrx_claimer.php",
+      "file": "claimtrx_claimer.php",
+      "site": "claimtrx",
+      "language": "php",
+      "url": "https://raw.githubusercontent.com/AbdulQayoomBoohar/skipcha-scripts-store/main/claimtrx_claimer.php"
+    },
+    {
+      "name": "cryptofuture_claimer.php",
+      "file": "cryptofuture_claimer.php",
+      "site": "cryptofuture",
+      "language": "php",
+      "url": "https://raw.githubusercontent.com/AbdulQayoomBoohar/skipcha-scripts-store/main/cryptofuture_claimer.php"
+    },
+    {
+      "name": "earnloop_claimer_v2.py",
+      "file": "earnloop_claimer_v2.py",
+      "site": "earnloop_claimer_v2",
+      "language": "python",
+      "url": "https://raw.githubusercontent.com/AbdulQayoomBoohar/skipcha-scripts-store/main/earnloop_claimer_v2.py"
+    },
+    {
+      "name": "earnsolana_claimer.php",
+      "file": "earnsolana_claimer.php",
+      "site": "earnsolana",
+      "language": "php",
+      "url": "https://raw.githubusercontent.com/AbdulQayoomBoohar/skipcha-scripts-store/main/earnsolana_claimer.php"
+    },
+    {
+      "name": "earnzilla_faucet_loop.php",
+      "file": "earnzilla_faucet_loop.php",
+      "site": "earnzilla",
+      "language": "php",
+      "url": "https://raw.githubusercontent.com/AbdulQayoomBoohar/skipcha-scripts-store/main/earnzilla_faucet_loop.php"
+    },
+    {
+      "name": "faucetpayme_public.php",
+      "file": "faucetpayme_public.php",
+      "site": "faucetpayme",
+      "language": "php",
+      "url": "https://raw.githubusercontent.com/AbdulQayoomBoohar/skipcha-scripts-store/main/faucetpayme_public.php"
+    },
+    {
+      "name": "faucetra_claimer.py",
+      "file": "faucetra_claimer.py",
+      "site": "faucetra",
+      "language": "python",
+      "url": "https://raw.githubusercontent.com/AbdulQayoomBoohar/skipcha-scripts-store/main/faucetra_claimer.py"
+    },
+    {
+      "name": "feyorra_claimer.php",
+      "file": "feyorra_claimer.php",
+      "site": "feyorra",
+      "language": "php",
+      "url": "https://raw.githubusercontent.com/AbdulQayoomBoohar/skipcha-scripts-store/main/feyorra_claimer.php"
+    },
+    {
+      "name": "freeltc_claimer.php",
+      "file": "freeltc_claimer.php",
+      "site": "freeltc",
+      "language": "php",
+      "url": "https://raw.githubusercontent.com/AbdulQayoomBoohar/skipcha-scripts-store/main/freeltc_claimer.php"
+    },
+    {
+      "name": "gainltc_claimer.php",
+      "file": "gainltc_claimer.php",
+      "site": "gainltc",
+      "language": "php",
+      "url": "https://raw.githubusercontent.com/AbdulQayoomBoohar/skipcha-scripts-store/main/gainltc_claimer.php"
+    },
+    {
+      "name": "luckywatch_claimer.py",
+      "file": "luckywatch_claimer.py",
+      "site": "luckywatch",
+      "language": "python",
+      "url": "https://raw.githubusercontent.com/AbdulQayoomBoohar/skipcha-scripts-store/main/luckywatch_claimer.py"
+    },
+    {
+      "name": "monsterfaucet_public.php",
+      "file": "monsterfaucet_public.php",
+      "site": "monsterfaucet",
+      "language": "php",
+      "url": "https://raw.githubusercontent.com/AbdulQayoomBoohar/skipcha-scripts-store/main/monsterfaucet_public.php"
+    },
+    {
+      "name": "moonptc_limefaucet_claimer.php",
+      "file": "moonptc_limefaucet_claimer.php",
+      "site": "moonptc_limefaucet",
+      "language": "php",
+      "url": "https://raw.githubusercontent.com/AbdulQayoomBoohar/skipcha-scripts-store/main/moonptc_limefaucet_claimer.php"
+    },
+    {
+      "name": "nyxtap_claimer.py",
+      "file": "nyxtap_claimer.py",
+      "site": "nyxtap",
+      "language": "python",
+      "url": "https://raw.githubusercontent.com/AbdulQayoomBoohar/skipcha-scripts-store/main/nyxtap_claimer.py"
+    },
+    {
+      "name": "orionearn_claimer.php",
+      "file": "orionearn_claimer.php",
+      "site": "orionearn",
+      "language": "php",
+      "url": "https://raw.githubusercontent.com/AbdulQayoomBoohar/skipcha-scripts-store/main/orionearn_claimer.php"
+    },
+    {
+      "name": "pick.php",
+      "file": "pick.php",
+      "site": "pick",
+      "language": "php",
+      "url": "https://raw.githubusercontent.com/AbdulQayoomBoohar/skipcha-scripts-store/main/pick.php"
+    },
+    {
+      "name": "playnxc_claimer.py",
+      "file": "playnxc_claimer.py",
+      "site": "playnxc",
+      "language": "python",
+      "url": "https://raw.githubusercontent.com/AbdulQayoomBoohar/skipcha-scripts-store/main/playnxc_claimer.py"
+    },
+    {
+      "name": "satoshion_claimer.py",
+      "file": "satoshion_claimer.py",
+      "site": "satoshion",
+      "language": "python",
+      "url": "https://raw.githubusercontent.com/AbdulQayoomBoohar/skipcha-scripts-store/main/satoshion_claimer.py"
+    },
+    {
+      "name": "shibpay_faucet_loop.php",
+      "file": "shibpay_faucet_loop.php",
+      "site": "shibpay",
+      "language": "php",
+      "url": "https://raw.githubusercontent.com/AbdulQayoomBoohar/skipcha-scripts-store/main/shibpay_faucet_loop.php"
+    },
+    {
+      "name": "skipcha_allinone_claimer.php",
+      "file": "skipcha_allinone_claimer.php",
+      "site": "skipcha_allinone",
+      "language": "php",
+      "url": "https://raw.githubusercontent.com/AbdulQayoomBoohar/skipcha-scripts-store/main/skipcha_allinone_claimer.php"
+    }
+  ]
+}
